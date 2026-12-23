@@ -1,5 +1,5 @@
 # 🧠 Sentiment Analysis Studio
-
+live : https://sentiment-analysis-cid53dn2ttmdtjg2hucbpp.streamlit.app/
 ### Advanced NLP & Machine Learning Application
 
 An interactive, AI-powered Natural Language Processing application for
